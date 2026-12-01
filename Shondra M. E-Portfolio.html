@@ -1,0 +1,249 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Shondra M. E-Portfolio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<style>
+/* Layout: fixed identity rail on the left (desktop), long single column of sections on the right; stacks on phones. */
+:root {
+  --bg: #f6f7fa;
+  --surface: #ffffff;
+  --fg: #16203a;
+  --muted: #55607a;
+  --line: #d9dde8;
+  --navy: #1c2d5a;
+  --accent: #a3262f;
+  --chip: #e8ecf6;
+  --font-ui: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-read: "Source Serif 4", Georgia, "Times New Roman", serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1424; --surface: #171e33; --fg: #e8ebf4; --muted: #a2abc4;
+    --line: #2b3454; --navy: #9db4f0; --accent: #ff8f96; --chip: #222b48;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f1424; --surface: #171e33; --fg: #e8ebf4; --muted: #a2abc4;
+  --line: #2b3454; --navy: #9db4f0; --accent: #ff8f96; --chip: #222b48;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  background: var(--bg); color: var(--fg);
+  font-family: var(--font-ui); font-size: 16px; line-height: 1.6;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 40px 56px;
+}
+a { color: inherit; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.wrap { max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 64px; }
+
+/* Identity rail */
+.rail { position: sticky; top: 32px; align-self: start; display: flex; flex-direction: column; gap: 28px; }
+.mono { width: 72px; height: 72px; border-radius: 50%; background: var(--navy); color: var(--bg);
+  display: grid; place-items: center; font-family: var(--font-read); font-size: 28px; font-weight: 600; letter-spacing: .02em; }
+.rail h1 { font-family: var(--font-read); font-weight: 600; font-size: 34px; line-height: 1.1; margin: 0 0 8px; text-wrap: balance; }
+.rail .role { margin: 0; color: var(--muted); font-size: 15px; }
+.rail nav { display: flex; flex-direction: column; gap: 2px; border-left: 2px solid var(--line); }
+.rail nav a { text-decoration: none; color: var(--muted); font-size: 14px; font-weight: 500; padding: 5px 0 5px 14px; margin-left: -2px; border-left: 2px solid transparent; }
+.rail nav a:hover { color: var(--fg); border-left-color: var(--accent); }
+
+/* Sections */
+main { display: flex; flex-direction: column; gap: 64px; min-width: 0; }
+section { min-width: 0; scroll-margin-top: 24px; }
+.label { font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin: 0 0 20px; }
+h2 { font-family: var(--font-read); font-size: 26px; font-weight: 600; line-height: 1.2; margin: 0 0 16px; text-wrap: balance; }
+h3 { font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 12px; }
+.group { display: flex; flex-direction: column; gap: 36px; }
+
+.intro { font-family: var(--font-read); font-size: 22px; line-height: 1.45; margin: 0; max-width: 34em; }
+.bio { margin-top: 20px; }
+.bio p { font-family: var(--font-read); font-size: 18px; line-height: 1.7; max-width: 38em; margin: 0 0 1.1em; }
+.cv { display: inline-block; margin-top: 8px; font-weight: 600; color: var(--navy); text-decoration: underline; text-underline-offset: 4px; }
+.objectives { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0 0; padding: 0; list-style: none; }
+.objectives li { background: var(--chip); color: var(--navy); font-weight: 600; font-size: 15px; padding: 8px 16px; border-radius: 999px; }
+
+.list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.list li { padding: 14px 0; border-top: 1px solid var(--line); }
+.list li:last-child { border-bottom: 1px solid var(--line); }
+.list .sub { display: block; color: var(--muted); font-size: 14px; }
+.list strong { font-weight: 600; }
+
+.philosophy p { font-family: var(--font-read); font-size: 18px; line-height: 1.7; max-width: 38em; margin: 0 0 1.1em; }
+.philosophy blockquote { margin: 28px 0 0; padding: 0 0 0 20px; border-left: 3px solid var(--accent);
+  font-family: var(--font-read); font-style: italic; font-size: 22px; line-height: 1.4; color: var(--navy); }
+
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 24px; }
+.panel p { margin: 0; }
+.dtitle { font-family: var(--font-read); font-size: 22px; font-weight: 600; line-height: 1.3; margin: 0 0 6px; }
+.dsub { font-family: var(--font-read); font-size: 18px; color: var(--muted); margin: 0; }
+
+.pubs { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.pubs li { font-family: var(--font-read); font-size: 18px; line-height: 1.45; padding-left: 20px; position: relative; }
+.pubs li::before { content: ""; position: absolute; left: 0; top: .6em; width: 8px; height: 8px; background: var(--accent); border-radius: 50%; }
+
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 36px; }
+.theme-btn { align-self: flex-start; font: inherit; font-size: 13px; font-weight: 600; color: var(--muted); background: none;
+  border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; cursor: pointer; }
+.theme-btn:hover { color: var(--fg); border-color: var(--muted); }
+.theme-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+footer { color: var(--muted); font-size: 13px; padding-top: 8px; }
+
+@media (max-width: 860px) {
+  body { padding-block: 24px 40px; }
+  .wrap { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+  .rail { position: static; gap: 20px; }
+  .rail nav { flex-direction: row; flex-wrap: wrap; border-left: 0; gap: 8px; }
+  .rail nav a { border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; margin: 0; }
+  .rail nav a:hover { border-color: var(--accent); }
+  main { gap: 52px; }
+  .intro { font-size: 20px; }
+}
+</style>
+
+<div class="wrap">
+  <aside class="rail">
+    <div class="mono" aria-hidden="true">SM</div>
+    <div>
+      <h1>Shondra M.</h1>
+      <p class="role">Ph.D. student in Communication Sciences and Disorders, Howard University</p>
+    </div>
+    <nav aria-label="Portfolio sections">
+      <a href="#about">About</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#research">Research</a>
+      <a href="#credentials">Education and credentials</a>
+      <a href="#service">Service and professional life</a>
+    </nav>
+    <button class="theme-btn" id="themeBtn" type="button">Switch theme</button>
+  </aside>
+
+  <main>
+    <section id="about">
+      <p class="label">Doctoral e-portfolio</p>
+      <p class="intro">I am a licensed and certified Speech-Language Pathologist with extensive experience working with children and adults with speech and language disorders. My background in communication disorders consists of providing training, quality assurance, assessment, diagnosis, and intervention. My research interests include cultural responsiveness, health disparities, and literacy.</p>
+      <div class="bio">
+        <p>With a career background in business management consulting and education, I earned my M.S. in Communication Sciences and Disorders from Howard University. I am licensed in D.C. and Maryland with a Certificate of Clinical Competency from the American Speech-Language-Hearing Association (ASHA) and have provided services as a speech-language pathologist for individuals with a range of speech and language disorders. Experience has been in D.C. government, D.C. public and charter schools, Maryland public schools, and Early Intervention.</p>
+        <p>As a Speech-Language Pathologist, my career objectives include researching topics involving cultural responsiveness and health disparities, being an instructor in higher education, evaluating programs, and impacting policy.</p>
+      </div>
+      <!-- Curriculum vitae link: add <a class="cv" href="URL">Curriculum vitae</a> here once the CV URL is available -->
+      <ul class="objectives" aria-label="Career objectives">
+        <li>Consultant</li>
+        <li>Program Evaluator</li>
+        <li>Professor/Researcher</li>
+      </ul>
+    </section>
+
+    <section id="teaching" class="group">
+      <div>
+        <p class="label">Teaching</p>
+        <h2>Teaching philosophy</h2>
+        <div class="philosophy">
+          <p>My teaching philosophy aims to integrate experiential learning with constructivism, with the primary goal of engaging students to be active learners. As an instructor, I want to be an advocate for students to ensure that all who want to learn are set up to succeed. My hope is to use my past experiences to put theory into practice during learning activities while using dynamic avenues to keep students engaged. I believe that teaching and learning involves a sort of give-and-take from everyone involved. All participants are valuable and can learn from each other.</p>
+          <p>Putting theory into practice involves learning by doing. This has been the most effective way of learning in my experience. What makes learning come alive is incorporating diversity and different ways of thinking. I come as a humble servant first, having valuable knowledge to share and acknowledging that I do not know everything. I am fascinated to learn something new every day. As a university or college professor, I will take cues from current and past instructors who treated students with respect. Cultural humility is important when making sure that all students feel a sense of belonging regardless of race, ethnicity, social class, age, gender, religion, or different abilities. My hope is to give everyone a voice to be heard, knowing that their thoughts and opinions matter.</p>
+          <p>Practical ways to incorporate diversity would involve choosing materials that highlight differences, such as reading about people of different nationalities. Classroom discussions, guest speakers, videos, hands-on activities, case studies and scenarios, as well as student projects are some ways that will be used to engage students. Achievement of outcomes will be determined by functional activities that illustrate student learning, pivoting when necessary to allow flexibility.</p>
+          <blockquote>Keeping students first is my philosophy.</blockquote>
+        </div>
+      </div>
+      <div>
+        <h3>Courses taught</h3>
+        <ul class="list">
+          <li>Intro to Communication Sciences and Disorders</li>
+          <li>PRAXIS Examination for Speech-Language Pathology</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="research" class="group">
+      <div>
+        <p class="label">Research</p>
+        <h2>Research focus</h2>
+        <div class="panel">
+          <p>My research aim is to investigate how education policy/politics is addressed and impacts Culturally and Linguistically Diverse students with language and literacy difficulties.</p>
+        </div>
+      </div>
+      <div>
+        <h3>Dissertation</h3>
+        <div class="panel">
+          <p class="dtitle">Culturally Responsive Practices of Speech-Language Pathologists</p>
+          <p class="dsub">Examining the cultural responsiveness of SLPs in early intervention and school-based settings</p>
+        </div>
+      </div>
+      <div>
+        <h3>Publications and presentations</h3>
+        <ul class="pubs">
+          <li>“The Scholar Behind the Screen: Doctoral Students’ Perspectives on Navigating Generative AI While Preserving Scholarly Judgement”</li>
+          <li>“The ACCESS Framework: A Guide for Artificial Intelligence, Cognition, and Communication”</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="credentials" class="group">
+      <div>
+        <p class="label">Education and credentials</p>
+        <h2>Academic background</h2>
+        <ul class="list">
+          <li><strong>Ph.D. Student, Communication Sciences and Disorders</strong><span class="sub">Howard University, Washington, DC</span></li>
+          <li><strong>Graduate Certificate Student, Preparing Future Faculty</strong><span class="sub">Howard University, Washington, DC</span></li>
+          <li><strong>M.S., Communication Sciences and Disorders</strong><span class="sub">Howard University, Washington, DC</span></li>
+          <li><strong>B.A., English</strong><span class="sub">Spelman College, Atlanta, GA</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Certificates and licenses</h3>
+        <ul class="list">
+          <li><strong>ASHA Certificate of Clinical Competency</strong><span class="sub">Speech-Language Pathology</span></li>
+          <li><strong>District of Columbia License</strong><span class="sub">Speech-Language Pathology</span></li>
+          <li><strong>Maryland License</strong><span class="sub">Speech-Language Pathology</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="service" class="group">
+      <div>
+        <p class="label">Service and professional life</p>
+        <h2>Community service</h2>
+        <ul class="list">
+          <li>Clinical fellowship supervisor</li>
+        </ul>
+      </div>
+      <div class="cols">
+        <div>
+          <h3>Professional organizations</h3>
+          <ul class="list">
+            <li>American Educational Research Association</li>
+            <li>American Speech-Language-Hearing Association</li>
+            <li>Council of Academic Programs in Communication Sciences and Disorders</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Professional development</h3>
+          <ul class="list">
+            <li>American Speech-Language-Hearing Association Convention</li>
+            <li>National Black Association of Speech-Language Pathologists Convention</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <footer>Shondra M. · Howard University · Doctoral e-portfolio</footer>
+  </main>
+</div>
+
+<script>
+(function () {
+  var btn = document.getElementById("themeBtn");
+  var root = document.documentElement;
+  btn.addEventListener("click", function () {
+    var dark = root.getAttribute("data-theme") === "dark" ||
+      (!root.getAttribute("data-theme") && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    root.setAttribute("data-theme", dark ? "light" : "dark");
+  });
+})();
+</script>
+
+</body></html>
